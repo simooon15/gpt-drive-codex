@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPT Drive Codex"
+  short_description: "跨 Agent 交接与 Drive Desktop 增量同步，保护双方修改和项目状态"
+  default_prompt: "使用 $gpt-drive-codex 完成本项目交接并报告本地同步与待确认状态。"
+policy:
+  allow_implicit_invocation: true

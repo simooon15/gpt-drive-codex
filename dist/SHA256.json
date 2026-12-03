@@ -1,0 +1,14 @@
+[
+  {
+    "file": "gpt-drive-codex-skill-0.3.0.zip",
+    "sha256": "8555d5dd1d75a53ec589634db4a2dc91fe903ebd53360e932f706a5f0119e721",
+    "bytes": 32390,
+    "members": 9
+  },
+  {
+    "file": "gpt-drive-codex-project-0.3.0.zip",
+    "sha256": "13331a8f63e1268f6b1ed64b30dab1b43304bbbd6af104c711db4fa5d44106af",
+    "bytes": 47948,
+    "members": 16
+  }
+]
